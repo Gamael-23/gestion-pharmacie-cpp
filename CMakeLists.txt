@@ -9,7 +9,7 @@ set(CMAKE_AUTOUIC ON)
 
 find_package(Qt6 REQUIRED COMPONENTS Widgets Sql PrintSupport)
 
-# Liste EXPLICITE (évite les fichiers parasites)
+
 set(SOURCES
     src/main.cpp
     src/data/database.cpp
