@@ -1,0 +1,5 @@
+C:/Projet/PharmaApp/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/PharmaManager.dir
+C:/Projet/PharmaApp/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Projet/PharmaApp/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Projet/PharmaApp/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/PharmaManager_autogen_timestamp_deps.dir
+C:/Projet/PharmaApp/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/PharmaManager_autogen.dir

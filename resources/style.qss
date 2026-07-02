@@ -1,0 +1,179 @@
+/* PHARMAGEST PRO - MEDICAL PRO THEME */
+QMainWindow, QWidget {
+    background-color: #F8FAFC; /* Fond clinique très clair */
+    color: #1E293B;            /* Texte sombre professionnel */
+    font-family: "Segoe UI", "Inter", "Arial", sans-serif;
+    font-size: 13px;
+}
+
+/* --- SIDEBAR --- */
+/* --- SIDEBAR (Dark Slate Premium) --- */
+QListWidget#sidebar {
+    background-color: #0F172A; /* Slate 900 : sombre, élégant, contraste fort */
+    border: none;
+    border-right: 1px solid #1E293B;
+    padding: 16px 8px;
+}
+QListWidget#sidebar::item {
+    color: #94A3B8; /* Slate 400 : texte doux, lisible sur fond sombre */
+    padding: 12px 16px;
+    margin: 4px 0;
+    border-radius: 8px;
+    font-weight: 500;
+}
+QListWidget#sidebar::item:hover {
+    background-color: #1E293B; /* Slate 800 */
+    color: #F1F5F9;
+}
+QListWidget#sidebar::item:selected {
+    background-color: #0D9488; /* Teal : accent qui "pop" parfaitement */
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* --- DASHBOARD COMPONENTS --- */
+QWidget#card, QWidget#panel {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 16px;
+}
+QLabel#kpiTitle {
+    color: #64748B;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+QLabel#kpiValue {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0F172A;
+    margin-top: 4px;
+}
+QLabel#kpiSub {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    margin-top: 8px;
+    font-weight: 500;
+}
+QLabel#kpiSub.up {
+    background-color: #DCFCE7;
+    color: #166534;
+}
+QLabel#kpiSub.down {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
+
+/* --- TABLES & TREES --- */
+QTableWidget, QTableView {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    gridline-color: #F1F5F9;
+    outline: none;
+    padding: 0 8px;
+}
+QHeaderView::section {
+    background-color: #F8FAFC;
+    color: #475569;
+    padding: 10px 12px;
+    border: none;
+    border-bottom: 2px solid #E2E8F0;
+    font-weight: 600;
+    font-size: 12px;
+    text-align: left;
+}
+QTableWidget::item {
+    padding: 10px 0;
+    color: #334155;
+}
+QTableWidget::item:selected {
+    background-color: #E0F2FE; /* Bleu clair sélection */
+    color: #0C4A6E;
+}
+
+/* Progress Bars (Stock Levels) */
+QProgressBar {
+    background-color: #F1F5F9;
+    border-radius: 6px;
+    text-align: center;
+    color: transparent;
+    height: 8px;
+    min-width: 80px;
+}
+QProgressBar::chunk { border-radius: 6px; }
+QProgressBar#critique::chunk { background-color: #EF4444; }
+QProgressBar#faible::chunk { background-color: #F59E0B; }
+QProgressBar#ok::chunk { background-color: #10B981; }
+
+/* Badges */
+QLabel#badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    text-align: center;
+}
+QLabel#badge.critique {
+    background-color: #FEE2E2;
+    color: #DC2626;
+    border: 1px solid #FECACA;
+}
+QLabel#badge.faible {
+    background-color: #FEF3C7;
+    color: #D97706;
+    border: 1px solid #FDE68A;
+}
+QLabel#badge.ok {
+    background-color: #D1FAE5;
+    color: #059669;
+    border: 1px solid #A7F3D0;
+}
+
+/* --- BUTTONS & INPUTS --- */
+QPushButton {
+    background-color: #0284C7; /* Bleu médical principal */
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 13px;
+}
+QPushButton:hover { background-color: #0369A1; }
+QPushButton:pressed { background-color: #075985; }
+
+QPushButton#secondary {
+    background-color: #F1F5F9;
+    color: #475569;
+}
+QPushButton#secondary:hover { background-color: #E2E8F0; }
+
+QPushButton#danger {
+    background-color: #EF4444;
+    color: #FFFFFF;
+}
+QPushButton#danger:hover { background-color: #DC2626; }
+
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: #0F172A;
+}
+QLineEdit:focus {
+    border-color: #0284C7;
+    background-color: #F8FAFC;
+}
+
+/* --- USER PROFILE --- */
+QWidget#userProfile {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    margin: 12px;
+    border: 1px solid #E2E8F0;
+}
